@@ -1,4 +1,5 @@
 
+
 ![Falling Title](assets/TitleCard.png)
 
 # falling-nes
@@ -10,6 +11,7 @@ This is my first go at both assembly programming and designing an entire game fr
 ### Usage
 To play, `falling.nes` can be loaded into an NES emulator such as FCEUX or Bizhawk.
 To assemble from source, run `NESASM3 falling.asm` using the NESASM v3.1 assembler (link below).
+This produces `falling.nes`.
 
 ## References and Resources
 - The [Nerdy Nights tutorials](http://nerdy-nights.nes.science/#main_tutorial), especially [Nerdy Nights Sound](http://nerdy-nights.nes.science/#audio_tutorial)
